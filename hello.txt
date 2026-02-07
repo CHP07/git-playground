@@ -1,2 +1,1 @@
-Learning Git is powerful
-This change is from a feature branch
+Hello-footer from feature-footer branch
